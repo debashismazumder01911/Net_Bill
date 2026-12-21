@@ -1,0 +1,6 @@
+{
+  "name": "My Net Technology",
+  "description": "মাই নেট টেকনোলজি - আইএসপি ব্যবস্থাপনা, বিলিং, একাধিক মাইক্রোটিক রাউটার ও এসএমএস মডিউল ড্যাশবোর্ড",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

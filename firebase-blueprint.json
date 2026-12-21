@@ -1,0 +1,45 @@
+{
+  "entities": {
+    "customers": {
+      "title": "Customer",
+      "description": "Broadband and ISP customer records",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "username": { "type": "string" },
+        "mobile": { "type": "string" },
+        "address": { "type": "string font-mono" },
+        "area": { "type": "string" },
+        "packageName": { "type": "string" },
+        "billAmount": { "type": "number" },
+        "status": { "type": "string" },
+        "expiryDate": { "type": "string" }
+      },
+      "required": ["name", "username"]
+    },
+    "mikrotik_routers": {
+      "title": "MikrotikRouter",
+      "description": "Mikrotik routers configuration",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "username": { "type": "string" },
+        "ipAddress": { "type": "string" },
+        "apiPort": { "type": "number font-mono" },
+        "status": { "type": "string" }
+      },
+      "required": ["name", "username", "ipAddress"]
+    },
+    "app_settings": {
+      "title": "AppSettings",
+      "description": "General application configurations",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "adminEmail": { "type": "string" }
+      }
+    }
+  }
+}
